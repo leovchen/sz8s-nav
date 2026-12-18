@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="深圳八年级上册历史、道法、地理、生物真题题库导航，四大学科八个入口。">
+<title>深圳八上真题题库 · 导航</title>
+<style>
+  :root{
+    --bg:#F7F4ED;--paper:#FFF;--ink:#23211D;--muted:#7C776E;--line:#E7E2D7;
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0;min-height:100vh;display:flex;flex-direction:column;
+    background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    -webkit-font-smoothing:antialiased;line-height:1.5;
+  }
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px;width:100%;}
+  main{flex:1;width:100%;}
+
+  /* header：紧凑单行，字号均衡 */
+  header{padding:26px 0 16px;}
+  .head-row{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;}
+  .eyebrow{
+    display:inline-block;font-size:14px;letter-spacing:.12em;font-weight:700;
+    color:var(--muted);text-transform:uppercase;margin-bottom:6px;
+  }
+  .eyebrow::before{
+    content:"";display:inline-block;width:20px;height:2px;
+    background:#B14A32;vertical-align:middle;margin-right:10px;
+  }
+  h1{margin:0;font-size:clamp(26px,2.8vw,34px);line-height:1.15;letter-spacing:-.01em;font-weight:800;}
+  .lead{margin:6px 0 0;font-size:clamp(14px,1.5vw,16px);color:var(--muted);}
+  .head-stat{display:flex;gap:18px;flex:0 0 auto;padding-bottom:4px;}
+  .head-stat div{text-align:center;}
+  .head-stat b{display:block;font-size:22px;line-height:1;color:#B14A32;}
+  .head-stat span{display:block;font-size:13px;color:var(--muted);margin-top:4px;}
+
+  /* 四科网格：收紧 */
+  .grid{width:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;padding-bottom:20px;}
+  .subject{
+    --accent:#333;--soft:#F1EEE6;
+    background:var(--paper);border:1px solid var(--line);border-radius:14px;
+    padding:18px 20px 16px;box-shadow:0 1px 2px rgba(35,33,29,.04),0 8px 20px rgba(35,33,29,.05);
+    transition:transform .18s ease,box-shadow .18s ease;
+  }
+  .subject:hover{transform:translateY(-2px);box-shadow:0 2px 4px rgba(35,33,29,.05),0 14px 28px rgba(35,33,29,.09);}
+  .s-head{display:flex;align-items:center;gap:11px;margin-bottom:12px;}
+  .s-icon{
+    width:40px;height:40px;flex:0 0 40px;border-radius:11px;
+    background:var(--soft);color:var(--accent);display:flex;align-items:center;justify-content:center;
+  }
+  .s-icon svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;}
+  .s-head h2{margin:0;font-size:20px;letter-spacing:.02em;}
+  .s-head p{margin:1px 0 0;font-size:11px;color:var(--muted);letter-spacing:.04em;}
+
+  .entry{
+    display:flex;align-items:center;justify-content:space-between;gap:10px;
+    padding:11px 14px;margin-top:9px;
+    border:1px solid var(--line);border-radius:10px;background:#FDFCF9;
+    text-decoration:none;color:inherit;transition:background .15s ease,border-color .15s ease;
+  }
+  .entry:first-of-type{margin-top:0;}
+  .entry:hover,.entry:focus-visible{background:var(--soft);border-color:var(--accent);outline:none;}
+  .entry strong{display:block;font-size:15px;font-weight:700;}
+  .entry small{display:block;font-size:11px;color:var(--muted);margin-top:1px;}
+  .arrow{
+    flex:0 0 auto;width:26px;height:26px;border-radius:50%;
+    background:var(--soft);color:var(--accent);
+    display:flex;align-items:center;justify-content:center;font-size:14px;line-height:1;
+    transition:transform .15s ease;
+  }
+  .entry:hover .arrow,.entry:focus-visible .arrow{transform:translate(2px,-2px);}
+
+  footer{
+    border-top:1px solid var(--line);padding:12px 0 20px;
+    font-size:11px;color:var(--muted);
+    display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
+  }
+  @media (max-width:760px){
+    header{padding:22px 0 12px;}
+    .head-row{align-items:flex-start;gap:12px;}
+    .head-stat{gap:12px;}
+    .head-stat b{font-size:20px;}
+    .head-stat span{font-size:12px;}
+    h1{font-size:27px;}
+    .grid{grid-template-columns:1fr;gap:12px;padding-bottom:14px;}
+    .subject{padding:16px 18px 14px;border-radius:13px;}
+    .s-head h2{font-size:19px;}
+    .entry{padding:12px 14px;}
+    .entry strong{font-size:15px;}
+  }
+  @media (max-width:420px){
+    .head-row{flex-direction:column;align-items:flex-start;}
+    .head-stat{padding-bottom:0;}
+  }
+</style>
+</head>
+<body>
+  <header>
+    <div class="wrap head-row">
+      <div>
+        <span class="eyebrow">深圳 · 八年级上册</span>
+        <h1>真题题库导航</h1>
+        <p class="lead">历史 · 地理 · 生物 · 道法，四大学科八个入口，点开即练。</p>
+      </div>
+      <div class="head-stat">
+        <div><b>4</b><span>学科</span></div>
+        <div><b>8</b><span>题库</span></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="grid">
+
+      <article class="subject" style="--accent:#B14A32;--soft:#F9EDE8;">
+        <div class="s-head">
+          <div class="s-icon">
+            <svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v16H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H19"/><path d="M8 7h7M8 11h5"/></svg>
+          </div>
+          <div><h2>历史</h2><p>八年级上册 · 真题</p></div>
+        </div>
+        <a class="entry" href="https://leovchen.github.io/sz8h-xzt/" target="_blank" rel="noopener">
+          <span><strong>选择题题库</strong><small>一题一屏 · 提交即判分</small></span><span class="arrow">↗</span>
+        </a>
+        <a class="entry" href="https://leovchen.github.io/sz8h-clwt/" target="_blank" rel="noopener">
+          <span><strong>非选择题题库</strong><small>材料问答 · 逐问给答案</small></span><span class="arrow">↗</span>
+        </a>
+      </article>
+
+      <article class="subject" style="--accent:#3D6AA8;--soft:#EAF0F8;">
+        <div class="s-head">
+          <div class="s-icon">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 4 5.7 4 9s-1.4 6.4-4 9c-2.6-2.6-4-5.7-4-9s1.4-6.4 4-9z"/></svg>
+          </div>
+          <div><h2>地理</h2><p>八年级上册 · 真题</p></div>
+        </div>
+        <a class="entry" href="https://leovchen.github.io/sz8geo-choice/" target="_blank" rel="noopener">
+          <span><strong>选择题题库</strong><small>一题一屏 · 提交即判分</small></span><span class="arrow">↗</span>
+        </a>
+        <a class="entry" href="https://leovchen.github.io/sz8geo-material/" target="_blank" rel="noopener">
+          <span><strong>非选择题题库</strong><small>材料问答 · 逐问给答案</small></span><span class="arrow">↗</span>
+        </a>
+      </article>
+
+      <article class="subject" style="--accent:#2F6B52;--soft:#E9F2ED;">
+        <div class="s-head">
+          <div class="s-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 3v18"/><path d="M5 6h14"/><path d="M7 6l-3 6h6zM17 6l-3 6h6z"/><path d="M8 21h8"/></svg>
+          </div>
+          <div><h2>道法</h2><p>八年级上册 · 真题</p></div>
+        </div>
+        <a class="entry" href="https://leovchen.github.io/sz8b-choice/" target="_blank" rel="noopener">
+          <span><strong>选择题题库</strong><small>一题一屏 · 提交即判分</small></span><span class="arrow">↗</span>
+        </a>
+        <a class="entry" href="https://leovchen.github.io/sz8b-material/" target="_blank" rel="noopener">
+          <span><strong>非选择题题库</strong><small>材料问答 · 逐问给答案</small></span><span class="arrow">↗</span>
+        </a>
+      </article>
+
+      <article class="subject" style="--accent:#6E8B3D;--soft:#EFF3E6;">
+        <div class="s-head">
+          <div class="s-icon">
+            <svg viewBox="0 0 24 24"><path d="M20 4c-8 0-14 3-14 10a6 6 0 0 0 6 6c7 0 10-6 8-16z"/><path d="M4 21c2-5 5-8 11-11"/></svg>
+          </div>
+          <div><h2>生物</h2><p>八年级上册 · 真题</p></div>
+        </div>
+        <a class="entry" href="https://leovchen.github.io/sz8s-hkjq/" target="_blank" rel="noopener">
+          <span><strong>选择题题库</strong><small>一题一屏 · 提交即判分</small></span><span class="arrow">↗</span>
+        </a>
+        <a class="entry" href="https://leovchen.github.io/sz8s-fugh/" target="_blank" rel="noopener">
+          <span><strong>非选择题题库</strong><small>材料问答 · 逐问给答案</small></span><span class="arrow">↗</span>
+        </a>
+      </article>
+
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <span>深圳八年级上册 · 真题题库入口</span>
+    <span>点击卡片在新标签页打开对应题库</span>
+  </footer>
+</body>
+</html>
